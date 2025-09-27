@@ -57,27 +57,6 @@ This full-stack web application is designed to bridge the gap between job seeker
 **Authentication:**  
 * 🔐 **Firebase Authentication** (For Google login)
 
-## ⚙️ **How to Run**
-
-1. **📂 Clone the repository:**  
-   `git clone <repository_url>`
-
-2. **🖥️ Navigate to the directory:**  
-   `cd JobJunction`
-
-3. **🔧 Install the backend dependencies:**  
-   Navigate to the backend directory and install dependencies:
-   `cd backend && npm install`
-
-4. **🔧 Install the frontend dependencies:**  
-   Navigate to the frontend directory and install dependencies:
-   `cd frontend && npm install`
-
-5. **⚙️ Set up environment variables:**  
-   Add your environment variables for Firebase and MongoDB in `.env` files for both the frontend and backend.
-
-6. **🚀 Run the application:**  
-   Run the backend and frontend servers:
 
    - **Backend:**  
      `npm start` (from the `backend` directory)
@@ -85,8 +64,7 @@ This full-stack web application is designed to bridge the gap between job seeker
    - **Frontend:**  
      `npm start` (from the `frontend` directory)
 
-7. **🌐 Open the application:**  
-   Open the app in your browser at `http://localhost:3000`.
+
 
 ---
 
